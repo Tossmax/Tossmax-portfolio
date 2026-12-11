@@ -1,356 +1,279 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
-      integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Ahmed Ogunbiyi is an independent product designer and frontend developer creating clear, thoughtful digital experiences."
     />
-    <link rel="stylesheet" type="text/css" href="style.css" />
-    <title>MY PORTFOLIO DESIGN</title>
-    <style type="text/css">
-      @font-face {
-        font-family: 'helvetica';
-        src: url('https://candyfonts.com/wp-data/2018/10/26/11538/HELR45W.ttf')
-            format('woff'),
-          url('https://candyfonts.com/wp-data/2018/10/26/11538/HELR45W.ttf')
-            format('opentype'),
-          url('https://candyfonts.com/wp-data/2018/10/26/11538/HELR45W.ttf')
-            format('truetype');
-      }
-    </style>
-    <link href="https://fonts.cdnfonts.com/css/lausanne" rel="stylesheet" />
+    <meta name="theme-color" content="#f5f4ef" />
+    <title>Ahmed Ogunbiyi — Product Designer & Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <div class="topnav" id="myTopnav">
-        <a href="index.html" class="active">TOSSMAX</a>
-        <a href="index.html">Home</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-        <a href="javascript:void(0);" class="icon" id="op-btn">
-          <i class="fa fa-bars"></i>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="wordmark" href="#home" aria-label="Ahmed Ogunbiyi, home">
+          <span class="wordmark-mark">A</span>
+          <span>AHMED<span class="wordmark-dot">.</span></span>
         </a>
-      </div>
-      <div class="hero-text">
-        <p class="name">TOSSMAX DESIGN</p>
-        <div class="second-text">
-          <p class="description">
-            I'm Ahmed Ogunbiyi, a passionate UX Designer and Developer. I
-            started my journey as a graphic designer in 2020, mid-lockdown.
-          </p>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#work">Selected work</a>
+          <a href="#about">About</a>
+          <a href="#approach">Approach</a>
+          <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
         </div>
-      </div>
-      <hr class="breaking" />
-      <div class="socials">
-        <p>
-          Designer focused on UX Deisgn <br />
-          & Web Development
-        </p>
-        <div class="social-media">
-          <div class="first">
-            <p>Learn more</p>
-            <a href="#projects">Projects</a>
-          </div>
-          <div class="second">
-            <p class="i1">Socials</p>
-            <a href="https://www.behance.net/tossmax" target="_blank" class="i2"
-              >Behance</a
-            >
-            <a href="https://www.behance.net/Tossmax" target="_blank" class="i3"
-              >Dribbble</a
-            >
-            <a
-              href="https://web.facebook.com/Tossmax"
-              target="_blank"
-              class="i4"
-              >Facebook</a
-            >
-            <a href="https://www.instagram.com/tossmax_" class="i5"
-              >Instagram</a
-            >
-            <a
-              href="https://www.linkedin.com/in/ahmed-ogunbiyi-43a5a9161"
-              target="_blank"
-              class="i6"
-              >LinkedIn</a
-            >
-            <a
-              href="https://twitter.com/heggey_harlarde"
-              target="_blank"
-              class="i7"
-              >Twitter</a
-            >
-          </div>
-        </div>
-        <pre>tossmax61@gmail.com</pre>
-      </div>
+      </nav>
     </header>
-    <div class="about" id="about">
-      <div class="bighead">
-        <pre>About</pre>
-        <h5>
-          I create interactive designs for complex web and mobile applications
-        </h5>
-      </div>
-      <p>
-        Through user flow diagrams, site maps, and interactive wireframes.
-        Conducted UX Research by interactively testing designs using high and
-        low-fidelity prototypes.
-      </p>
-      <div class="learn-more">
-        <img src="img/Ahmed.jpg" alt="meeting" width="328px" height="232px" />
-        <div>
-          <span>
-            I'm Ahmed Ogunbiyi, a passionate UX Designer and Web Developer. My
-            professional journey commenced as a graphic designer in 2020, right
-            in the midst of the lockdown.
-          </span>
-          <a
-            href="https://drive.google.com/file/d/1_1qygHSmQFKKAPwg94-qKzCMUuKuizJi/view?usp=share_link"
-            download="RESUME_W"
-            target="_blank"
-          >
-            <button class="btn" type="button">Learn More</button>
-          </a>
-        </div>
-      </div>
-      <hr class="breaking" />
-      <div class="projects" id="projects">
-        <div class="col1">
-          <pre>Projects</pre>
-          <p>
-            I'm a UX Designer that focuses on user-centered design principles
-            creating simple and intuitive user interfaces that will contribute
-            to 100% profit growth.<br />
-            <a href="https://www.behance.net/tossmax" target="_blank"
-              ><button class="btn">Check Projects</button></a
-            > 
-          </p>
-          <p>
-            I understand the fundamental principles of advertising various
-            products and services. However, I believe it's crucial to prioritize
-            and align with the expectations of employers and customers. I am
-            open to discussing, as well as implementing, amendments and changes
-            as needed.
-          </p>
-        </div>
-        <div class="col2">
-          <div>
-            <img
-              src="img/first.jpg"
-              alt="projects"
-              width="350px"
-              height="200px"
-              class="im1"
-            />
-            <div class="descriB">
-              <pre>Food Ordering Project</pre>
-              <p>
-                Effortless food delivery right to your doorstep via phone calls
-                or a visit to the restaurant is a popular choice. While placing
-                orders through phone calls may seem convenient, occasional
-                miscommunications can arise.
-              </p>
-              <a
-                href="https://www.behance.net/gallery/143377243/Just-Okele-Food-Ordering-Delivery-app-redesign"
-                target="_blank"
-                >View case study<i
-                  class="fa-solid fa-arrow-right"
-                  style="color: #ffffff"
-                ></i
-              ></a>
-            </div>
-          </div>
-          <div>
-            <img
-              src="img/second.jpg"
-              alt="projects"
-              width="600px"
-              height="340px"
-              class="im2"
-            />
-            <div class="descriB">
-              <pre>Health Assistant Project</pre>
-              <p>
-                Accessing personalized health information poses challenges for
-                many, leading to confusion, frustration, and diminished
-                motivation for healthy lifestyle changes.
-              </p>
-              <a
-                href="https://www.behance.net/gallery/154289073/YouFirst"
-                target="_blank"
-                >View case study<i
-                  class="fa-solid fa-arrow-right"
-                  style="color: #ffffff"
-                ></i
-              ></a>
-            </div>
-          </div>
-          <div>
-            <img
-              src="img/third.jpg"
-              alt="projects"
-              width="290px"
-              height="240px"
-              class="im3"
-            />
-            <div class="descriB">
-              <pre>NFT Project</pre>
-              <p>
-                Venturing into the world of NFTs (Non-fungible Tokens), I
-                conquered this challenge within a mere 24 hours.
-              </p>
-              <a
-                href="https://www.behance.net/gallery/131127643/Billionaire-club-landing-page-for-web-and-mobile-design"
-                target="_blank"
-                >View case study<i
-                  class="fa-solid fa-arrow-right"
-                  style="color: #ffffff"
-                ></i
-              ></a>
-            </div>
-          </div>
-        </div>
-        <hr class="breaking" />
-        <div
-          style="margin: 40px; width: 80%; height: 50px"
-          class="adjust"
-        ></div>
-      </div>
-    </div>
-    <div class="myapproach">
-      <div class="maindiv">
-        <pre>My Approach</pre>
-        <div class="approach">
-          <span>
-            Priority lies in aligning with the expectations of both employers
-            and customers.
-          </span>
-          <div class="arrange">
-            <div class="p1">
-              <h6>USER EXPERIENCE DESIGN</h6>
-              <p>
-                User Needs, Content Features, Information Architecture,<br />
-                Wireframing, Interface Design, Usability Testing
-              </p>
-            </div>
-            <div class="p2">
-              <h6>USER INTERFACE DESIGN</h6>
-              <p>wireframing, ideation, design mockups</p>
-            </div>
-          </div>
-          <div class="arrange">
-            <div class="p1">
-              <h6>MOTION DESIGN</h6>
-              <p>
-                I create various animations for my projects by <br />
-                bringing prototype to life
-              </p>
-            </div>
-            <div class="p2">
-              <h6>WEB DEVELOPMENT</h6>
-              <p>
-                I am a frontend web developer <br />
-                using html, css and javascript to bring<br />
-                my design to life
-              </p>
-            </div>
-          </div>
-          <a
-            href="https://drive.google.com/file/d/1_1qygHSmQFKKAPwg94-qKzCMUuKuizJi/view?usp=share_link"
-            download="RESUME_W"
-            target="_blank"
-          >
-            <button class="btn" type="button">Check My Resume</button>
-          </a>
-        </div>
-      </div>
-      <hr class="breaking" />
-      <div class="process">
-        <pre>Design Process</pre>
-        <div class="pr1">
-          <p>
-            Understanding the need of the project, making a plan , ideate and
-            create a design.
-          </p>
-          <p>
-            Before I design, I make sure to understand the project's goals,
-            target audience, and competition. This helps me create a
-            user-friendly interface with a clear vision.
-          </p>
-        </div>
-      </div>
-      <div class="design-process">
-        <a href="#">DISCOVER</a>
-        <a href="#">DEFINE</a>
-        <a href="#">IDEATE</a>
-        <a href="#">DESIGN</a>
-        <a href="#">TEST</a>
-      </div>
-      <hr class="breaking" />
-      <div class="contact" id="contact">
-        <div class="bighead">
-          <pre>Contact</pre>
-          <h5>
-            Looking forward to discussing how I might be able to help on your
-          </h5>
-        </div>
-        <p>
-          project. If you want to ask me a question or work on a project , fill
-          out the form below
-        </p>
-        <div class="frm">
-          <form
-            id="contact-form"
-            accept-charset="UTF-8"
-          >
-            <label for="name">Name</label>
-            <input
-              name="Name"
-              type="text"
-              id="name"
-              placeholder="Enter your name"
-              required
-            />
 
-            <label for="email" style="padding-right: 35px">Email</label>
-            <input
-              name="Email"
-              type="email"
-              id="email"
-              placeholder="Enter email address"
-              required
-            />
+    <main>
+      <section class="hero container" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> INDEPENDENT DESIGNER & DEVELOPER</p>
+          <h1>I make digital<br />feel <span class="accent-word">human.</span></h1>
+          <div class="hero-bottom">
+            <p class="hero-intro">
+              I'm Ahmed Ogunbiyi. I bring product ideas to life with thoughtful
+              UX, distinctive interfaces, and frontend code that makes them real.
+            </p>
+            <a class="text-link" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-portrait">
+          <div class="portrait-frame">
+            <img src="img/Ahmed.jpg" alt="Ahmed Ogunbiyi, product designer and developer" />
+          </div>
+          <div class="portrait-note">
+            <span class="note-star" aria-hidden="true">✳</span>
+            <span>Good ideas<br />deserve great design.</span>
+          </div>
+          <span class="portrait-index">INDEPENDENT · OPEN TO PROJECTS</span>
+        </div>
+        <div class="hero-scroll" aria-hidden="true"><span></span> SCROLL TO EXPLORE</div>
+      </section>
 
-            <label for="message">Description</label>
-            <textarea id="message" placeholder="Enter project brief"></textarea>
-            <input type="submit" value="Send" class="btn" />
-          </form>
+      <section class="intro-band" id="about">
+        <div class="container intro-grid">
+          <p class="section-label"><span>01</span> A LITTLE ABOUT ME</p>
+          <div class="intro-content">
+            <h2>
+              I partner with ambitious people to turn complex challenges into
+              <span>clear, useful experiences.</span>
+            </h2>
+            <div class="intro-details">
+              <p>
+                From first sketch to final build, I connect the dots between
+                what people need and what a business wants to achieve. My work
+                spans research, product design, and frontend development.
+              </p>
+              <a class="button button-dark" href="https://drive.google.com/file/d/1_1qygHSmQFKKAPwg94-qKzCMUuKuizJi/view?usp=share_link" target="_blank" rel="noreferrer">
+                View my resume <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
         </div>
+      </section>
+
+      <section class="work-section container" id="work">
+        <div class="section-heading">
+          <div>
+            <p class="section-label"><span>02</span> SELECTED WORK</p>
+            <h2>Ideas, made tangible<span class="accent-word">.</span></h2>
+          </div>
+          <p class="section-aside">A selection of product and interface design explorations.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-card-wide">
+            <a
+              class="project-image project-image-food"
+              href="https://www.behance.net/gallery/143377243/Just-Okele-Food-Ordering-Delivery-app-redesign"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="View Just Okele food delivery case study on Behance"
+            >
+              <img src="img/first.jpg" alt="Just Okele food ordering and delivery app screens" loading="lazy" />
+              <span class="image-action" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-meta">
+              <div>
+                <p class="project-type">PRODUCT DESIGN · FOOD & DELIVERY</p>
+                <h3>Just Okele</h3>
+                <p class="project-summary">
+                  Making it easier to discover local dishes and order a good
+                  meal, without the back-and-forth.
+                </p>
+              </div>
+              <a class="project-link" href="https://www.behance.net/gallery/143377243/Just-Okele-Food-Ordering-Delivery-app-redesign" target="_blank" rel="noreferrer">
+                View case study <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-tall">
+            <a
+              class="project-image project-image-health"
+              href="https://www.behance.net/gallery/154289073/YouFirst"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="View YouFirst health assistant case study on Behance"
+            >
+              <img src="img/second.jpg" alt="YouFirst personal health assistant app concept" loading="lazy" />
+              <span class="image-action" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-meta">
+              <div>
+                <p class="project-type">UX/UI DESIGN · DIGITAL HEALTH</p>
+                <h3>YouFirst</h3>
+                <p class="project-summary">
+                  A personal health assistant concept that makes wellness
+                  information feel more approachable and personal.
+                </p>
+              </div>
+              <a class="project-link" href="https://www.behance.net/gallery/154289073/YouFirst" target="_blank" rel="noreferrer">
+                View case study <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-tall">
+            <a
+              class="project-image project-image-nft"
+              href="https://www.behance.net/gallery/131127643/Billionaire-club-landing-page-for-web-and-mobile-design"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="View Billionaire Club landing page case study on Behance"
+            >
+              <img src="img/third.jpg" alt="Billionaire Club NFT landing page design" loading="lazy" />
+              <span class="image-action" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-meta">
+              <div>
+                <p class="project-type">WEB DESIGN · NFT / COMMUNITY</p>
+                <h3>Billionaire Club</h3>
+                <p class="project-summary">
+                  A bold landing page concept designed to introduce a digital
+                  collectibles community.
+                </p>
+              </div>
+              <a class="project-link" href="https://www.behance.net/gallery/131127643/Billionaire-club-landing-page-for-web-and-mobile-design" target="_blank" rel="noreferrer">
+                View case study <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="work-footer">
+          <p>Have a challenge in mind? I’d love to hear about it.</p>
+          <a class="text-link" href="#contact">Let's make something useful <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="services-section" id="approach">
+        <div class="container">
+          <div class="section-heading services-heading">
+            <div>
+              <p class="section-label"><span>03</span> WHAT I BRING</p>
+              <h2>From the first question<br />to the final pixel<span class="accent-word">.</span></h2>
+            </div>
+            <p class="section-aside">Thoughtful collaboration at every step of the journey.</p>
+          </div>
+          <div class="services-grid">
+            <article class="service-card">
+              <span class="service-number">01</span>
+              <h3>Product strategy & UX</h3>
+              <p>Research, user flows, information architecture, wireframes, and usability testing.</p>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-card">
+              <span class="service-number">02</span>
+              <h3>Interface design</h3>
+              <p>Clear visual systems and polished interfaces for web and mobile products.</p>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-card">
+              <span class="service-number">03</span>
+              <h3>Motion & prototyping</h3>
+              <p>Interactive prototypes and purposeful motion that bring product ideas to life.</p>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-card">
+              <span class="service-number">04</span>
+              <h3>Frontend development</h3>
+              <p>Responsive, accessible interfaces built with HTML, CSS, and JavaScript.</p>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="process-section container">
+        <div class="process-copy">
+          <p class="section-label"><span>04</span> HOW I WORK</p>
+          <h2>Make the right thing.<br /><span>Make the thing right.</span></h2>
+          <p>
+            Great work starts with listening. I learn the context, align on the
+            problem, explore directions, and test the details before calling it
+            done.
+          </p>
+        </div>
+        <ol class="process-list">
+          <li><span>01</span><div><h3>Discover</h3><p>Understand the people, goals, and constraints.</p></div></li>
+          <li><span>02</span><div><h3>Define</h3><p>Focus the challenge and agree what success means.</p></div></li>
+          <li><span>03</span><div><h3>Explore</h3><p>Turn insights into ideas, flows, and prototypes.</p></div></li>
+          <li><span>04</span><div><h3>Design & build</h3><p>Craft the experience and bring it to the browser.</p></div></li>
+          <li><span>05</span><div><h3>Test & refine</h3><p>Learn from feedback and make the work stronger.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="container contact-inner">
+          <p class="section-label"><span>05</span> HAVE A PROJECT?</p>
+          <h2>Let's make something<br /><span>people love using.</span></h2>
+          <p class="contact-copy">
+            Tell me what you’re building, where you’re stuck, or what you’d like
+            to make better. I’m open to freelance projects and thoughtful collaborations.
+          </p>
+          <a class="button button-light" href="mailto:tossmax61@gmail.com?subject=Let%27s%20work%20together">
+            Start a conversation <span aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-email" href="mailto:tossmax61@gmail.com">tossmax61@gmail.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="wordmark footer-wordmark" href="#home">
+          <span class="wordmark-mark">A</span>
+          <span>AHMED<span class="wordmark-dot">.</span></span>
+        </a>
+        <p>Thoughtful design. Useful technology.</p>
+        <div class="footer-links">
+          <a href="https://www.behance.net/tossmax" target="_blank" rel="noreferrer">Behance ↗</a>
+          <a href="https://www.instagram.com/tossmax_/" target="_blank" rel="noreferrer">Instagram ↗</a>
+          <a href="https://www.linkedin.com/in/ahmed-ogunbiyi-43a5a9161" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        </div>
+        <span class="copyright">© <span id="year"></span> Ahmed Ogunbiyi</span>
       </div>
-      <div class="footer">
-        <div class="foot1">
-          <pre>let’s chat</pre>
-          <p>tossmax61@gmail.com</p>
-        </div>
-        <div class="last-p">
-          <p>Tossmax Design</p>
-        </div>
-        <div class="footlast">
-          <a href="#">Behance</a>
-          <a href="#">Dribbble</a>
-          <a href="#">Instagram</a>
-        </div>
-      </div>
-    </div>
+    </footer>
+
     <script src="main.js"></script>
   </body>
 </html>
